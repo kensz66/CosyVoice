@@ -33,6 +33,7 @@ dependencies = [
     "pyworld==0.3.4",
     "rich==13.7.1",
     "soundfile==0.12.1",
+    "sync>=1.0.0",
     "tensorboard==2.14.0",
     "tensorrt-cu12-bindings==10.0.1 ; sys_platform == 'linux'",
     "tensorrt-cu12-libs==10.0.1 ; sys_platform == 'linux'",
