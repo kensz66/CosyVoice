@@ -40,6 +40,9 @@ tensorboard
 # Clangd files
 .cache
 compile_commands.json
+.venv/
+asset/
+pretrained_models/
 
 # train/inference files
 *.wav
